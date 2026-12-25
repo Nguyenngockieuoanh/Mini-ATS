@@ -1,0 +1,163 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+  font-size: 14px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/*
+ * Scoped reset for the Chakra UI Public Portal.
+ * Needed because ChakraProvider runs with resetCSS={false} to prevent
+ * clashing with Ant Design inside the Admin Portal.
+ */
+.public-shell *,
+.public-shell *::before,
+.public-shell *::after {
+  box-sizing: border-box;
+}
+
+.public-shell a {
+  text-decoration: none;
+}
+
+.public-shell button,
+.public-shell input,
+.public-shell select,
+.public-shell textarea {
+  font-family: inherit;
+}
+
+/* Eliminate default browser bevel borders & underlines on Chakra controls
+   (covers elements rendered inside portals such as Modals, Menus, Drawers) */
+.chakra-button,
+.chakra-menu__menuitem,
+.chakra-menu__menu-button,
+.chakra-modal__close-btn,
+.chakra-tabs__tab {
+  font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
+  text-decoration: none !important;
+  border-style: solid;
+  border-width: 0;
+  outline: none;
+}
+
+.chakra-button:focus-visible,
+.chakra-tabs__tab:focus-visible,
+.chakra-menu__menuitem:focus-visible {
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.22);
+}
+
+.chakra-button svg,
+.chakra-menu__menuitem svg,
+.public-shell svg.lucide {
+  stroke-width: 1.65;
+  flex-shrink: 0;
+}
+
+.chakra-heading {
+  letter-spacing: -0.02em;
+}
+
+.chakra-badge {
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+.chakra-input,
+.chakra-select,
+.chakra-textarea {
+  font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
+}
+
+/* Subtle custom scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Refined slate-indigo hero surface */
+.ats-hero-bg {
+  background:
+    radial-gradient(ellipse 75% 55% at 12% 8%, rgba(59, 130, 246, 0.26), transparent 60%),
+    radial-gradient(ellipse 65% 50% at 88% 18%, rgba(99, 102, 241, 0.22), transparent 55%),
+    linear-gradient(135deg, #0b1220 0%, #152238 52%, #1e3a8a 100%);
+}
+
+/* Subtle dot pattern overlay */
+.ats-dot-grid {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.09) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+/* Job card hover polish */
+.ats-job-card {
+  transition:
+    transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.2s ease;
+}
+
+.ats-job-card:hover {
+  transform: translateY(-2px);
+  border-color: #bfdbfe !important;
+  box-shadow:
+    0 12px 28px -12px rgba(15, 23, 42, 0.1),
+    0 4px 10px -4px rgba(37, 99, 235, 0.08);
+}
+
+/* Dropzone hover animation */
+.ats-dropzone {
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.ats-dropzone:hover {
+  border-color: #3b82f6;
+  background-color: #eff6ff;
+}
+
+/* Ant Design subtle polish inside admin portal */
+.ant-card {
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+}
+
+.ant-layout-sider .ant-menu-dark {
+  background: transparent;
+}
+
+.ant-layout-sider .ant-menu-dark .ant-menu-item {
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.ant-layout-sider .ant-menu-dark .ant-menu-item-selected {
+  background: rgba(37, 99, 235, 0.92);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.28);
+}
+
+.ant-table-wrapper .ant-table-thead > tr > th {
+  font-weight: 600;
+  color: #334155;
+  background: #f8fafc;
+}
